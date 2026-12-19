@@ -165,6 +165,8 @@ Key features include:
 
 ## ⭐ ZeedsReviews
 
+![Home](https://github.com/MoshoodSO/zeedsreviews/blob/main/zeeds/homepage.png)
+
 **ZeedsReviews** is a modern web-based platform for book editing and review services.  I designed and built this project through Loveable AI from end-to-end — from **brand identity and logo** to a **responsive, user-friendly website**.
 
 **Key highlights:**
