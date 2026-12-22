@@ -106,6 +106,11 @@ Here you will find:
 
 # 💡 Featured Projects  
 
+## Teacher's Aide - AI-Powered Teaching Assistant
+
+Teacher's Aide is a web application built to assist educators in generating comprehensive lesson plans and educational materials. By combining artificial intelligence with an intuitive interface, the platform simplifies lesson planning, allowing teachers to focus on what matters most—engaging their students.
+
+
 ## Career Copilot - An-powered job assitant
 
 ![Demo](https://github.com/MoshoodSO/career-compass/blob/main/graphics/careercopilot.gif)
