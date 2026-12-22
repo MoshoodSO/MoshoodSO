@@ -108,6 +108,9 @@ Here you will find:
 
 ## Teacher's Aide - AI-Powered Teaching Assistant
 
+![Demo](https://github.com/MoshoodSO/teacher-s-aide-ai/blob/main/demo.gif)
+
+
 Teacher's Aide is a web application built to assist educators in generating comprehensive lesson plans and educational materials. By combining artificial intelligence with an intuitive interface, the platform simplifies lesson planning, allowing teachers to focus on what matters most—engaging their students.
 
 - Simplify lesson plan creation with AI-powered suggestions
