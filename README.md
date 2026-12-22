@@ -117,7 +117,7 @@ Teacher's Aide is a web application built to assist educators in generating comp
 - Provide an intuitive dashboard for managing (securely store and retrieve) lessons
 - Enable file uploads for educational content (like PDF, JPG, etc)
 
-
+**💻 Stack**: TypeScript, React, React
 
 ## Career Copilot - An-powered job assitant
 
