@@ -110,6 +110,11 @@ Here you will find:
 
 Teacher's Aide is a web application built to assist educators in generating comprehensive lesson plans and educational materials. By combining artificial intelligence with an intuitive interface, the platform simplifies lesson planning, allowing teachers to focus on what matters most—engaging their students.
 
+- Simplify lesson plan creation with AI-powered suggestions
+- Provide an intuitive dashboard for managing (securely store and retrieve) lessons
+- Enable file uploads for educational content (like PDF, JPG, etc)
+
+
 
 ## Career Copilot - An-powered job assitant
 
