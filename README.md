@@ -119,6 +119,9 @@ Teacher's Aide is a web application built to assist educators in generating comp
 
 **💻 Stack**: TypeScript, React, Lovable.dev (platform)
 
+🔗 Repository: [GitHub Repo](https://github.com/MoshoodSO/teacher-s-aide-ai)
+
+
 ## Career Copilot - An-powered job assitant
 
 ![Demo](https://github.com/MoshoodSO/career-compass/blob/main/graphics/careercopilot.gif)
@@ -132,7 +135,6 @@ Career Copilot is an AI-powered job assistant that  helps job seekers turn their
 🔗 Repository: [GitHub Repo](https://github.com/MoshoodSO/career-compass)
 
 **💻 Stack**: Lovable, n8n, JSON
-
 
 
 ## ✈️🌟 British Airway Reviews Sentiment 
