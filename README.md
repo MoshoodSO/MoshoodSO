@@ -255,6 +255,9 @@ A web-based application to help young people track, validate, and manage the doc
 ---
 # 🎓 Teaching & Mentorship
 
+- 💻 Data Science Intern (SiaKet Syetems, Aug. 2026 – Sept. 2026)\
+  Working on data analysis and software development tasks, contributing to real-world projects while strengthening industry-ready programming and analytical skills.
+
 - 💻 Android Programming and Data Science Intern (Oasis Infobyte, June 2026 – Aug. 2026)\
   Working on data analysis and software development tasks, contributing to real-world projects while strengthening industry-ready programming and analytical skills.
 
