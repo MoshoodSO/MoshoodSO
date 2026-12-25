@@ -115,7 +115,7 @@ Teacher's Aide is a web application built to assist educators in generating comp
 
 - Simplify lesson plan creation with AI-powered suggestions
 - Provide an intuitive dashboard for managing (securely store and retrieve) lessons
-- Enable file uploads for educational content (like PDF, JPG, etc)
+- Enable file (PDF, JPG, etc) uploads for educational content 
 
 🔗 Repository: [GitHub Repo](https://github.com/MoshoodSO/teacher-s-aide-ai)
 
