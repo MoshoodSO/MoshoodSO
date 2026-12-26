@@ -117,8 +117,8 @@ Teacher's Aide is a web application built to assist educators in generating comp
 - Provide an intuitive dashboard for managing (securely store and retrieve) lessons
 - Enable file (PDF, JPG, etc) uploads for educational content 
 
-🔗 Repository: [GitHub Repo](https://github.com/MoshoodSO/teacher-s-aide-ai)
-🔗 Live site:  (https://teacher-s-aide.vercel.app/)
+🔗 Repository: [GitHub Repo](https://github.com/MoshoodSO/teacher-s-aide-ai)\
+🔗 Live site:  [Live site](https://teacher-s-aide.vercel.app/)
 
 **💻 Stack**: TypeScript, React, Lovable.dev (platform)
 
