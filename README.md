@@ -1,7 +1,7 @@
  <img width="15%" align="right" alt="working" 
   src="https://github.com/MoshoodSO/MoshoodSO/blob/main/work.png"/> 
   
-# 👨‍🏫 Hey! I'm Moshood.
+# 👨‍🏫 Hey! 
 
 ## About Me
 
