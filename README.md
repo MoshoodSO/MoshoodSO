@@ -1,5 +1,5 @@
- <img width="15%" align="right" alt="working" 
-  src="https://github.com/MoshoodSO/MoshoodSO/blob/main/work.png"/> 
+ <!--<img width="15%" align="right" alt="working" 
+  src="https://github.com/MoshoodSO/MoshoodSO/blob/main/work.png"/> -->
   
 # 👨‍🏫 Hey! 
 
